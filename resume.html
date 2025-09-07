@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resume</title>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font Awesome for icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+
+  <!-- Tailwind Config -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ["Inter", "system-ui", "sans-serif"],
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- Custom Styles -->
+  <style>
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes pulse-subtle {
+      0%, 100% { opacity: 0.8; }
+      50% { opacity: 1; }
+    }
+    .animate-fade-in-up { animation: fadeInUp 0.6s ease-out forwards; }
+    .animate-pulse-subtle { animation: pulse-subtle 2s ease-in-out infinite; }
+    .glassmorphism {
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+    .skill-bar { transition: all 0.8s ease-out; transform-origin: left; }
+    .skill-bar:hover { transform: scaleX(1.05); }
+    .section-card { transition: all 0.3s ease; }
+    .section-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 20px 25px -5px rgba(0,0,0,0.1),
+                  0 10px 10px -5px rgba(0,0,0,0.04);
+    }
+  </style>
+</head>
+
+<body class="min-h-screen bg-gradient-to-br from-slate-900 via-purple-900 to-slate-900 text-white font-sans overflow-x-hidden">
+  <div class="fixed inset-0 overflow-hidden pointer-events-none">
+    <div class="absolute top-1/4 left-1/4 w-72 h-72 bg-purple-500 rounded-full mix-blend-multiply filter blur-xl opacity-20 animate-pulse-subtle"></div>
+    <div class="absolute top-3/4 right-1/4 w-80 h-80 bg-blue-500 rounded-full mix-blend-multiply filter blur-xl opacity-20 animate-pulse-subtle" style="animation-delay: 1s;"></div>
+    <div class="absolute bottom-1/4 left-1/2 w-96 h-96 bg-indigo-500 rounded-full mix-blend-multiply filter blur-xl opacity-20 animate-pulse-subtle" style="animation-delay: 2s;"></div>
+  </div>
+
+  <div class="relative z-10 max-w-5xl mx-auto p-6 sm:p-10 space-y-10">
+
+    <header class="text-center py-12 sm:py-16 animate-fade-in-up">
+      <div class="relative inline-block">
+
+        <div class="w-40 h-40 mx-auto mb-8 rounded-full bg-gradient-to-r from-purple-400 to-pink-400 p-1">
+          <img src="nicakes.jpg" alt="Profile Picture" class="w-full h-full object-cover rounded-full border-4 border-slate-800" />
+        </div>
+        <div class="absolute -top-3 -right-3 w-7 h-7 bg-green-400 rounded-full border-2 border-white animate-pulse"></div>
+      </div>
+      <h1 class="text-4xl sm:text-6xl font-bold mb-3 text-white drop-shadow-lg">Jean Nica</h1>
+      <p class="text-xl sm:text-2xl text-slate-300 mb-6">BSIT Student</p>
+      <div class="flex flex-col sm:flex-row justify-center items-center sm:space-x-8 space-y-3 sm:space-y-0 text-base">
+        <span class="flex items-center space-x-2">
+          <div class="w-2.5 h-2.5 bg-blue-400 rounded-full"></div>
+          <span>jayca2817@gmail.com</span>
+        </span>
+        <span class="flex items-center space-x-2">
+          <div class="w-2.5 h-2.5 bg-green-400 rounded-full"></div>
+          <span>09650681245</span>
+        </span>
+        <span class="flex items-center space-x-2">
+          <div class="w-2.5 h-2.5 bg-purple-400 rounded-full"></div>
+          <span>Sta. Cruz, Ilocos Sur</span>
+        </span>
+      </div>
+    </header>
+
+
+    <div class="space-y-8">
+
+      <section class="glassmorphism rounded-2xl p-8 section-card animate-fade-in-up" style="animation-delay: 0.2s;">
+        <h2 class="text-2xl sm:text-3xl font-bold mb-4 flex items-center">
+          <div class="w-9 h-9 bg-gradient-to-r from-blue-400 to-purple-400 rounded-lg mr-3 flex items-center justify-center">
+            <i class="fas fa-user text-white text-sm"></i>
+          </div>
+          About Me
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-lg">
+          I am a 22-year-old student from Sta. Cruz, Ilocos Sur, currently pursuing a degree in Information Technology. 
+          I originally studied Interior Design but shifted my focus to technology to follow my passion for problem-solving, 
+          coding, and creating digital solutions. My background in design gives me a creative perspective, 
+          while my IT journey allows me to combine technical skills with creativity to build user-friendly and impactful projects.
+        </p>
+      </section>
+
+      <section class="glassmorphism rounded-2xl p-8 section-card animate-fade-in-up" style="animation-delay: 0.3s;">
+        <h2 class="text-2xl sm:text-3xl font-bold mb-6 flex items-center">
+          <div class="w-9 h-9 bg-gradient-to-r from-yellow-400 to-orange-400 rounded-lg mr-3 flex items-center justify-center">
+            <i class="fas fa-tools text-white text-sm"></i>
+          </div>
+          Skills
+        </h2>
+
+        <div class="space-y-5 text-lg">
+          <div>
+            <div class="flex justify-between mb-2">
+              <span class="font-medium">HTML/CSS</span>
+              <span class="text-slate-400">95%</span>
+            </div>
+            <div class="w-full bg-slate-700 rounded-full h-3">
+              <div class="skill-bar bg-gradient-to-r from-blue-400 to-purple-400 h-3 rounded-full" style="width: 95%"></div>
+            </div>
+          </div>
+
+          <div>
+            <div class="flex justify-between mb-2">
+              <span class="font-medium">JavaScript</span>
+              <span class="text-slate-400">80%</span>
+            </div>
+            <div class="w-full bg-slate-700 rounded-full h-3">
+              <div class="skill-bar bg-gradient-to-r from-green-400 to-blue-400 h-3 rounded-full" style="width: 80%"></div>
+            </div>
+          </div>
+
+          <div>
+            <div class="flex justify-between mb-2">
+              <span class="font-medium">PHP</span>
+              <span class="text-slate-400">70%</span>
+            </div>
+            <div class="w-full bg-slate-700 rounded-full h-3">
+              <div class="skill-bar bg-gradient-to-r from-purple-400 to-pink-400 h-3 rounded-full" style="width: 70%"></div>
+            </div>
+          </div>
+
+          <div>
+            <div class="flex justify-between mb-2">
+              <span class="font-medium">Kotlin</span>
+              <span class="text-slate-400">60%</span>
+            </div>
+            <div class="w-full bg-slate-700 rounded-full h-3">
+              <div class="skill-bar bg-gradient-to-r from-yellow-400 to-red-400 h-3 rounded-full" style="width: 60%"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="glassmorphism rounded-2xl p-8 section-card animate-fade-in-up" style="animation-delay: 0.5s;">
+        <h2 class="text-2xl sm:text-3xl font-bold mb-6 flex items-center">
+          <div class="w-9 h-9 bg-gradient-to-r from-indigo-400 to-purple-400 rounded-lg mr-3 flex items-center justify-center">
+            <i class="fas fa-graduation-cap text-white text-sm"></i>
+          </div>
+          Education
+        </h2>
+
+        <div class="space-y-6 text-lg">
+          <div class="border-l-2 border-indigo-400 pl-4">
+            <h3 class="font-semibold text-white">Information Technology</h3>
+            <p class="text-indigo-300">ISPSC</p>
+            <p class="text-slate-400 text-sm">2023 - Present</p>
+          </div>
+          <div class="border-l-2 border-indigo-400 pl-4">
+            <h3 class="font-semibold text-white">Interior Design</h3>
+            <p class="text-indigo-300">UNP</p>
+            <p class="text-slate-400 text-sm">2021 - 2023</p>
+          </div>
+          <div class="border-l-2 border-indigo-400 pl-4">
+            <h3 class="font-semibold text-white">HS - SHS</h3>
+            <p class="text-indigo-300">PRPMA</p>
+            <p class="text-slate-400 text-sm">2015 - 2021</p>
+          </div>
+        </div>
+      </section>
+
+    </div> 
+
+  </div> 
+</body>
+</html>
